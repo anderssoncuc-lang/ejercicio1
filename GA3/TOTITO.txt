@@ -1,0 +1,14 @@
+TOTITO
+MENU TOTITO
+1. Añadir jugadores 
+2. Juega jugador 1
+3. Juega jugador 2
+4. Validar ganador 
+5. Salir
+
+Matriz de 3x3, debemos hacer que el jugador agg datos por posiciones, solicitamos la posición q debe ingresar.
+Si la posición, ejemplo, pone una X en 0x0, que se diferente a null para que no se agg, (matriz STRING)
+cuando las posiciones estén llenas, entra a la opción de validar, SI FORMO por ejemplo, una linea vertical, o una horizontal (NO EN X, ni en diagonal) LO VALIDAMOS CON UN IF, cada que un jugador ponga una posición, mostramos la MATRIZ
+
+
+(GA3_CamilaHernández) 
